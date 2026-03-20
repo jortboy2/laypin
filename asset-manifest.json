@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/laypin/static/css/main.e6c13ad2.css",
+    "main.js": "/laypin/static/js/main.a08ae2d4.js",
+    "static/js/453.ad1df690.chunk.js": "/laypin/static/js/453.ad1df690.chunk.js",
+    "index.html": "/laypin/index.html",
+    "main.e6c13ad2.css.map": "/laypin/static/css/main.e6c13ad2.css.map",
+    "main.a08ae2d4.js.map": "/laypin/static/js/main.a08ae2d4.js.map",
+    "453.ad1df690.chunk.js.map": "/laypin/static/js/453.ad1df690.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a08ae2d4.js"
+  ]
+}
